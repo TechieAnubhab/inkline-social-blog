@@ -1,0 +1,12 @@
+@import "../../styles.css";
+
+.banner {
+  position: sticky;
+  top: 68px;
+  z-index: 30;
+  padding: 10px 18px;
+  background: #ffe2df;
+  color: #9f2424;
+  font-weight: 800;
+  border-bottom: 1px solid #efb8b2;
+}

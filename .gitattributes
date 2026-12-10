@@ -1,0 +1,9 @@
+dist/** linguist-generated=true
+node_modules/** linguist-vendored=true
+package-lock.json linguist-generated=true
+styles.css linguist-generated=true
+*.css linguist-generated=true
+*.jsx linguist-language=JavaScript
+*.js linguist-language=JavaScript
+*.jsx linguist-detectable=true
+*.js linguist-detectable=true
